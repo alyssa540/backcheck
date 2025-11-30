@@ -25,16 +25,7 @@ userrouter.get('/', async (req, res) => {
         res.send({user:result, msg:"one user"}); } catch (error) {
         console.log(error);
     }});
-
-
-
-
-
-
-
-
-
-        // delete user
+// delete user
 userrouter.delete('/delete/:id', async (req, res) => {
     try {
         let result = await User.findByIdAndDelete(req.params.id);

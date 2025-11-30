@@ -25,16 +25,7 @@ productrouter.get('/', async (req, res) => {
         res.send({product:result, msg:"one product"}); } catch (error) {
         console.log(error);
     }});
-
-
-
-
-
-
-
-
-
-        // delete product
+ // delete product
 productrouter.delete('/delete/:id', async (req, res) => {
     try {
         let result = await product.findByIdAndDelete(req.params.id);
